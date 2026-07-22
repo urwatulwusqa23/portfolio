@@ -1,7 +1,7 @@
 export const profile = {
-  brand: "Urba",
+  brand: "Urwa",
   greeting: "Hello",
-  name: "Urba",
+  name: "Urwa",
   role: "Software Engineer",
   bio: "I'm a recent Software Engineering graduate who'd rather learn by shipping something real than by reading about it. Most of these projects started as an excuse to go deep on one hard problem — keeping a sale and a ledger entry consistent across services, joining a Spark job against a weather API, getting a TSP solver to return a route in under five seconds — and turned into full systems with their own tests, CI, and Docker setup. I like the backend and data side most: turning messy real-world data and requirements into something clean, tested, and running under production-shaped conditions. Right now I'm looking for a software engineering role where I get to keep doing exactly that.",
   ctaPrimary: { label: "Got a project?", href: "#contact" },
@@ -11,7 +11,7 @@ export const profile = {
   socials: {
     email: "mailto:urwatul25@gmail.com",
     github: "https://github.com/urwatulwusqa23",
-    linkedin: "https://linkedin.com/in/your-handle",
+    linkedin: "https://www.linkedin.com/in/urwa-tul-wusqa-725071262",
   },
   stats: [
     { value: "11+", label: "Completed Projects" },

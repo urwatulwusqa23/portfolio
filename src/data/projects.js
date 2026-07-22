@@ -11,24 +11,12 @@
 export const projects = [
   // --- has a live link ---
   {
-    title: "Hired — AI Job Tracker",
-    tags: ["Python", "FastAPI", "CI/CD", "93% coverage"],
-    description:
-      "A self-hosted job application tracker I built for myself, then kept extending: JWT auth, a Kanban board, and an AI copilot (Groq / Llama 3.3) that turns a pasted email into structured application data. It syncs with Gmail to auto-add applications and auto-mark rejections, and compares my CV against a job description to surface skill gaps and interview prep. FastAPI + SQLAlchemy + Alembic backend, 93% test coverage, CI on every push, one Docker command to run.",
-    github: "https://github.com/urwatulwusqa23/job-tracker",
-    live: "https://job-tracker-ai-fga4.onrender.com",
-    media: { type: "image", src: "/projects/job-tracker/cover.png" },
-    icon: "kanban",
-  },
-
-  // --- awaiting live links (SwiftERP, Kiryana Assistant — move up once added) ---
-  {
     title: "SwiftERP",
     tags: ["Clean Architecture", ".NET", "Redis", "CI/CD"],
     description:
       "A modular ERP built to prove I could handle the part most CRUD side-projects skip: real transactional consistency across modules. Posting a sale has to decrement stock and post a finance ledger entry in the same transaction, or the books don't balance — I implemented that pattern across Sales→Inventory/Finance and again for HR→Finance using shared DbContext transactions, then closed the loop with a Redis pub/sub notification stream and a cache-aside dashboard invalidated by those same domain events.",
     github: "https://github.com/urwatulwusqa23/SwiftERP",
-    live: null,
+    live: "https://swifterp-frontend.onrender.com/#/",
     media: [
       { type: "image", src: "/projects/swifterp/cover-1.jpg" },
       { type: "image", src: "/projects/swifterp/cover-2.jpg" },
@@ -40,12 +28,27 @@ export const projects = [
     description:
       "A multi-tenant grocery store platform serving three kinds of users from one system — shop owners, customers, and delivery riders. Owners get POS checkout with barcode scanning, low-stock alerts, a customer credit ledger (udhaar/khata), and a real-time revenue dashboard; customers browse live inventory by nearby store and check out without an account; riders claim deliveries and update status in one tap. Multi-tenancy is enforced with PostgreSQL global StoreId query filters, on top of a Clean Architecture backend (Domain/Application/Infrastructure/API) with JWT auth and per-endpoint rate limiting.",
     github: "https://github.com/urwatulwusqa23/kiryana-store-app",
-    live: null,
+    live: "https://kiryanastore.vercel.app/",
     media: [
       { type: "image", src: "/projects/kiryana-store/cover-1.png" },
       { type: "image", src: "/projects/kiryana-store/cover-2.png" },
     ],
   },
+  {
+    title: "Hired — AI Job Tracker",
+    tags: ["Python", "FastAPI", "CI/CD", "93% coverage"],
+    description:
+      "A self-hosted job application tracker I built for myself, then kept extending: JWT auth, a Kanban board, and an AI copilot (Groq / Llama 3.3) that turns a pasted email into structured application data. It syncs with Gmail to auto-add applications and auto-mark rejections, and compares my CV against a job description to surface skill gaps and interview prep. FastAPI + SQLAlchemy + Alembic backend, 93% test coverage, CI on every push, one Docker command to run.",
+    github: "https://github.com/urwatulwusqa23/job-tracker",
+    live: "https://job-tracker-ai-fga4.onrender.com/login",
+    media: [
+      { type: "image", src: "/projects/job-tracker/cover-1.png" },
+      { type: "image", src: "/projects/job-tracker/cover-2.png" },
+    ],
+    icon: "kanban",
+  },
+
+  // --- awaiting live links ---
   {
     title: "CampusMart",
     tags: ["ASP.NET Core", "PostgreSQL", "Angular", "Docker"],
