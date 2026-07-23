@@ -92,8 +92,10 @@ export const projects = [
       "An incremental stock ETL pipeline I built to go deep on the extract-transform-load pattern properly instead of writing a toy script. It pulls OHLCV data from Alpha Vantage, filters to only new rows, and upserts idempotently into a Postgres star schema (dim_company, dim_date, fact_stock_prices) — reruns never create duplicates. Nine automated data-quality checks (nulls, staleness, negative prices, duplicate keys) gate the pipeline before a Streamlit dashboard renders price history, returns, and moving averages.",
     github: "https://github.com/urwatulwusqa23/MarketFlow",
     live: null,
-    media: null,
-    icon: "chart",
+    media: [
+      { type: "image", src: "/projects/marketflow/cover-1.png" },
+      { type: "image", src: "/projects/marketflow/cover-2.png" },
+    ],
   },
   {
     title: "FitBot",
