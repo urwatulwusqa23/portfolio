@@ -33,6 +33,8 @@ export const techStack = [
   "Angular",
   "React",
   "Docker",
+  "Kafka",
+  "RabbitMQ",
   "PySpark",
   "Airflow",
   "dbt",
@@ -107,6 +109,10 @@ export const skillGroups = [
   {
     label: "Backend & Databases",
     items: ["ASP.NET Core", "FastAPI", "Node.js", "PostgreSQL", "MySQL", "SQLite"],
+  },
+  {
+    label: "Messaging & Streaming",
+    items: ["Kafka", "RabbitMQ"],
   },
   {
     label: "DevOps & Tooling",
