@@ -3,7 +3,7 @@ export const profile = {
   greeting: "Hello",
   name: "Urwa",
   role: "Software Engineer",
-  bio: "I'm a B.Sc Software Engineering graduate from Punjab University (FCIT), currently working as a Junior .NET Developer at NKU Technologies, where I build enterprise full-stack applications with ASP.NET Core, Entity Framework, and SQL Server. Outside my day job, these projects are where I go deep on things I don't get to touch at work yet — Spark pipelines, dbt models, TSP solvers, event-driven microservices. I'm actively expanding into applied AI (PyTorch, computer vision, LLM integration), and looking for backend or data engineering roles where I can keep building things end-to-end.",
+  bio: "I'm a B.Sc Software Engineering graduate from Punjab University (FCIT), currently working as a Junior .NET Developer at NKU Technologies, where I build enterprise full-stack applications with ASP.NET Core, Entity Framework, and SQL Server. Outside my day job, these projects are where I go deep on things I don't get to touch at work yet — Spark pipelines, dbt models, TSP solvers, event-driven microservices. I'm actively expanding into cloud (AWS, Azure) and applied AI (PyTorch, computer vision, LLM integration), and looking for backend or data engineering roles where I can keep building things end-to-end.",
   ctaPrimary: { label: "Got a project?", href: "#contact" },
   ctaSecondary: { label: "My resume", href: "/resume.pdf" },
   heroImage: { type: "image", src: "/images/profile.png" },
@@ -32,6 +32,8 @@ export const techStack = [
   "TypeScript",
   "Angular",
   "React",
+  "AWS",
+  "Azure",
   "Docker",
   "Kafka",
   "RabbitMQ",
@@ -115,8 +117,8 @@ export const skillGroups = [
     items: ["Kafka", "RabbitMQ"],
   },
   {
-    label: "DevOps & Tooling",
-    items: ["Docker", "GitHub Actions", "Git"],
+    label: "Cloud & DevOps",
+    items: ["AWS", "Azure", "Docker", "GitHub Actions", "Git"],
   },
   {
     label: "AI / ML",
